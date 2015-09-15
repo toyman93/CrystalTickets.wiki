@@ -9,7 +9,7 @@ Meeting [1](https://github.com/harrietrc/CrystalTickets/wiki/Meeting-1).[2](http
 ### [Process Documentation](https://github.com/harrietrc/CrystalTickets/wiki/Process-Documentation)
 
 ### Individual contribution
-Robin Feng. Tianqing Gong. Dae Kyung Kim. Chan Yang Lee. Shenghao Lu. Harriet Robinson-Chen. Adlin Arulanandu
+[Robin Feng](https://github.com/harrietrc/CrystalTickets/wiki/Robin-Feng). [Tianqing Gong](https://github.com/harrietrc/CrystalTickets/wiki/Tianqing-Gong). [Dae Kyung Kim](https://github.com/harrietrc/CrystalTickets/wiki/Dae-Kyung-Kim). [Chan Yang Lee](https://github.com/harrietrc/CrystalTickets/wiki/Chan-Yang-Lee). [Shenghao Lu](https://github.com/harrietrc/CrystalTickets/wiki/Shenghao-Lu). [Harriet Robinson-Chen](https://github.com/harrietrc/CrystalTickets/wiki/Harriet-Robinson-Chen). [Adlin Arulanandu](https://github.com/harrietrc/CrystalTickets/wiki/Adlin-Arulanandu)
 
 
 ###[Name mapping](https://github.com/toyman93/CrystalTickets/wiki/Team-(Github-usernames,-UPIs,-names))
