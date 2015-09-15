@@ -12,6 +12,6 @@ Meeting [1](https://github.com/harrietrc/CrystalTickets/wiki/Meeting-1).[2](http
 Robin Feng. Tianqing Gong. Dae Kyung Kim. Chan Yang Lee. Shenghao Lu. Harriet Robinson-Chen. Adlin Arulanandu
 
 
-###[Name mapping](https://github.com/harrietrc/CrystalTickets/wiki/mapping)
+###[Name mapping](https://github.com/toyman93/CrystalTickets/wiki/Team-(Github-usernames,-UPIs,-names))
 
 
