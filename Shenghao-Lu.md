@@ -1,4 +1,4 @@
-### What I did
+### Work completed
 - Pair programmed with Adlin to refactor the movement of the main character.
 - Refactored the shooting function.
 - Defined gravity in this game.
