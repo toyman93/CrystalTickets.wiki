@@ -4,6 +4,7 @@
 - Defined gravity in this game.
 - Formatted the github wiki.
 - Took all the meeting minutes.
+- Created READ-ME file
 
 ### Personal reflection points from retrospectives
 Pair programming is useful, because both of us can learn something from each other. Focus on sprites and basic game mechanics(such as character movement, shooting) first, because personally I think they have the highest priority in creating a game.
