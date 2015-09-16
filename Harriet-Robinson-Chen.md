@@ -1,3 +1,4 @@
+###Work completed
 * Player animations and states
 * Enemy player detection
 * Enemy patrolling
