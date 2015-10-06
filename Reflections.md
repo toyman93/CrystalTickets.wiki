@@ -1,10 +1,11 @@
 # Team Reflections
 
 ### John (Chanyang) lee
-This project was a good opportunity to experience practical application of agile practices. About Shared ownership is an important idea in self organising teams.
-Need to look at least 2 weeks ahead when sprint planning because of workload from other courses, especially PartIV project.
-Paired programming is useful when helping others get introduced to tools such as git, Unity etc.
-Branching is good practice for working on major different parts that don't have dependencies.
+This project was a good opportunity to experience practical application of agile practices. Firstly, shared ownership was an important idea in self organising teams so was therefore emphasised throughout.
+We had to take into account that we cannot work on the product full time; we needed to look at least 2 weeks ahead when sprint planning because of workload from other courses, especially PartIV project.
+Paired programming was useful when helping others get introduced to tools such as git, Unity etc. It was also useful for helping each other with implementation itself.
+Branching was good practice for working on major different parts that don't have dependencies.
+Another practice we picked up was branching off from the master again once we had a large scale merge. This reduced merge conflicts in consequent merges. The client was aware of this difficulty with branching practices, and gave us advice.
 
 ### Adlin Selestina Arulanandu
 SE761 was way different from what I thought it would be. I learnt many things during the course. That includes teamwork, dedication and Pair programming. Since I do not have any industrial experience of working in a project team, this experience was very vital for me. That too following agile indeed gave a rather comfortable feel for me. It helped me learn a lot about how a project would actually be, how people contribute etc. Being a newbie to Unity and even GitHub, Pair programming was of great help to me. Though I couldn’t contribute as much as others did, I did my best to learn unity and my teammates were considerate enough to patiently teach me and work with me in my pace. The weekly meeting helped us know each other’s progress.
