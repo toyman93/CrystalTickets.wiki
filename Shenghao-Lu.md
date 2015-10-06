@@ -9,6 +9,6 @@
 - Took all the meeting minutes.
 - Created READ-ME file
 
-### Personal reflection points from retrospectives
+### Personal reflection points from retrospectives for prototype
 - Pair programming is useful, because both of us can learn something from each other. 
 - Focus on sprites and basic game mechanics(such as character movement, shooting) first, because personally I think they have the highest priority in creating a game.
