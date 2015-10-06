@@ -2,7 +2,7 @@
 * Facilitated initial meeting to vote on project rankings, 
 * Created and submitted team portfolio/part of project plan
 * Contributed to the slides for our presentations, in particular those for my portion (we each did our own section)
-* Testing and fixing player movement/animation interaction with platforms
+* Testing and fixing player movement/animation as well as interaction with platforms
 * Start screen functionality
 
 
