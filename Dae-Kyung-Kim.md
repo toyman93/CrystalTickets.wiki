@@ -6,6 +6,11 @@
 * Sprite - background image
 * Lead in group meetings
 * Organised meetings both with PO and team members
+* Game ending mechanism, scene movement
+* Level designs - platform placement
+* Door & lever functionality & design
+* Refactoring UI
+* Lots of design, adjusting placement of sprites and getting sprites
 
 # Reflections
 
