@@ -5,6 +5,9 @@
 * Game Start Options
 * Game UI
 * Parallax background
+* Bgm
+* Item (Grenade)
+* Door mechanics
 
 Stories themselves as well as some tasks for these stories are still in progress, due to dependencies with merge with other members.
 
