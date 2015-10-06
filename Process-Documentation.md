@@ -105,3 +105,46 @@ The third sprint expanded the capabilities of the environment, player, and enemi
 **Reflection points from retrospective:**
 
 During the retrospective we discussed whether finding assets later in the process would affect the ease with which we would be able to develop some of  the features. It was noted that we would need to account for the time involved in finding and integrating these assets (e.g. with animation state machines) in our future sprint planning. During the sprint review we had presented separate mock levels for the different branches for this increment. We decided that in the future it was important to integrate each increment’s work before each review, and that we would need to make sure we set aside time to do this. Overall, however, our collaboration and  version control workflow was found to be working smoothly. Team members were reminded of previous group projects that used Unity. A better understanding of Unity’s components and the associated files has led to far less issues when merging code in this project.
+
+# Sprint 4
+###Software Increment Summary
+In our fourth sprint, we focused on refining features from the previous sprints, especially the first level, since it was a mock level. The level was redesigned to match the gameplay and story. The player and enemy mechanics were improved. Also during the refining process, environmental objects had a new makeover with sprites.
+
+**Number of stories completed:** 6
+* (UID : 20) Environments have traps
+    * Weighting: 3
+    * Acceptance Criteria:
+        * Inflict damage to the player on collision, decrease health.
+* (UID : 25) Environment hide characters and objects that are on platforms above them
+    * Weighting: 1
+    * Acceptance Criteria:
+        * Player doesn’t trigger enemy when above platform
+* (UID : 24) Characters are not able to see or detect other characters or objects that are behind a closed door.
+    * Weighting: 1
+    * Acceptance Criteria
+        * Player doesn’t trigger enemy when behind door
+* (UID : 101) Refactor main character
+    * Weighting: 3
+    * Acceptance Criteria
+        * Player movement and attack should be smoother
+* (UID : 27) First level: forest/jungle
+    * Weighting: 6
+    * Acceptance Criteria
+        * Playable first level map
+* (UID : 102) Find sprite / Animate Character
+    * Weighting: 3
+    * Acceptance Criteria
+        * Character animates in game
+
+**Acceptance tests:**
+* (UID: 20) Jump on top of a trap and validate health decrease.
+* (UID: 24, 25) Position the player on the platform or behind door appropriately away from the enemy’s view and validate no change in enemy state.
+* (UID: 101) Player controls should work seamlessly, when moving and shooting.
+* (UID: 27) Play the first level and be able to complete it.
+* (UID: 102) Check the animation works in game for the player when moving, jumping and shooting
+
+**Actual velocity vs. estimated velocity:** 17/17
+
+**Reflection points from retrospective:**
+
+Our actual velocity for the first time matched the estimated velocity, which was a big achievement for us. We feel that we planned more realistically and divided the tasks well. In terms of implementation, a lot of features that were delivered this sprint involved manual creation of Unity game objects rather than scripting. 
