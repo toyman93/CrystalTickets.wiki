@@ -11,7 +11,7 @@ Meeting [1](https://github.com/toyman93/CrystalTickets/wiki/Meeting-1).[2](https
 
 ### [Process Documentation](https://github.com/toyman93/CrystalTickets/wiki/Process-Documentation)
 
-### Individual contribution
+### [Individual contribution](https://github.com/toyman93/CrystalTickets/wiki/Reflections)
 [Robin Feng](https://github.com/harrietrc/CrystalTickets/wiki/Robin-Feng). [Tianqing Gong](https://github.com/toyman93/CrystalTickets/wiki/Tianqing-Gong). [Dae Kyung Kim](https://github.com/toyman93/CrystalTickets/wiki/Dae-Kyung-Kim). [Chan Yang Lee](https://github.com/toyman93/CrystalTickets/wiki/Chan-Yang-Lee-(John)). [Shenghao Lu](https://github.com/toyman93/CrystalTickets/wiki/Shenghao-Lu). [Harriet Robinson-Chen](https://github.com/toyman93/CrystalTickets/wiki/Harriet-Robinson-Chen). [Adlin Arulanandu](https://github.com/toyman93/CrystalTickets/wiki/Adlin-Arulanandu)
 
 ### Reflection
