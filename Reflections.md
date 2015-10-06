@@ -12,8 +12,7 @@ Our product owner, Mr. Miguel was very cooperative. He was mindful of our other 
 
 
 ### Robin Feng
-SE761 was a really interesting course for me. It was the first time I ever took an agile programming paper or followed an
-agile programming methodology. I learnt how useful peer programming can be, as we tend to work very well together
-when we are working on the same code. Less bugs occur when peer programming happens. Miguel was our product
-owner who was incredibly cooperative. He helped us learn more about agile processes in industry and made sure that
-things was going well for us when we were working on the game.
+SE761 was a really interesting course for me. It was the first time I ever took an agile programming paper or followed an agile programming methodology. 
+For agile, I learnt how useful peer programming can be as we tend to work very well together when we are working on the same code. Less bugs occur when peer programming happens. 
+Miguel was our product owner who was incredibly cooperative. He helped us learn more about agile processes in industry and made sure to contact us to make sure that things are doing good.
+The difference I found between real life agile and theoretical agile is that sometimes in real life, people have different commitments which makes agile processes pretty hard to execute, and thus ends up messing with the  momentum of the team. However, we managed to overcome these and sort out times in which we had good coding sessions together, mitigating these problems and making sure the momentum went smoothly.
