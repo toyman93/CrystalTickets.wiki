@@ -148,3 +148,62 @@ In our fourth sprint, we focused on refining features from the previous sprints,
 **Reflection points from retrospective:**
 
 Our actual velocity for the first time matched the estimated velocity, which was a big achievement for us. We feel that we planned more realistically and divided the tasks well. In terms of implementation, a lot of features that were delivered this sprint involved manual creation of Unity game objects rather than scripting. 
+
+# Sprint 5
+###Software Increment Summary
+The completion of the second level was the main focus of this sprint. New environmental objects were introduced for the second level. Additional and some optional functionality were added to the game, which had a lower priority in the backlog.
+
+**Number of stories completed:** 9
+* (UID: 28) Game level have a second level in military base
+    * Weighting: 6
+    * Acceptance Criteria:
+        * Playable second level map
+* (UID: 39) Enemy soldiers able to chase the player character across the level
+    * Weighting: 4
+    * Acceptance Criteria:
+        * Enemies move in the direction of the player when detected
+* (UID: 23) Environments have door switches
+    * Weighting: 3
+    * Acceptance Criteria
+        * Player can interact with the switches which causes the respective doors to open
+* (UID: 43) Enemies can move vertically
+    * Weighting: 1
+    * Acceptance Criteria
+        * Enemies can move about in y direction
+* (UID: 100) Menu Options
+    * Weighting: 3
+    * Acceptance Criteria
+        * Pause, resume, return to menu options during gameplay
+* (UID: 26) Environment has some platforms that fall apart
+    * Weighting: 1
+    * Acceptance Criteria
+        * Platform should fall apart when player jumps on top of it
+* (UID: 6) Start up screen have a background image
+    * Weighting: 1
+    * Acceptance Criteria
+        * Start screen should have relevant background images, including those for buttons
+* (UID: 22) Stairs
+    * Weighting: 2
+    * Acceptance Criteria
+        * A type of platform that allows characters to move vertically and diagonally without jumping
+* (UID: 16) Hiding spaces hide player from enemy
+    * Weighting: 3
+    * Acceptance Criteria
+        * An area that allows characters to hide from passing by enemies
+
+**Acceptance tests:**
+* (UID: 28) Play the second level and be able to complete it.
+* (UID: 39) Move the player near the enemy while being in sight, validate that enemy moves towards player.
+* (UID: 23) Each switch should be connected to a pair of doors. Validate that the switch only opens the assigned pair, and that the doors is actually opened after switch is triggered.
+* (UID: 43) Check that the enemies are able to move in y direction.
+* (UID: 100) Check each of the menu options: pausing the game, returning to main menu, resume, restart game.
+* (UID: 26) Move the player on top of a falling platform and check that the platform behaves as expected. Restart the level and check that the properties are reset.
+* (UID: 6) Scaling of background image with buttons should render correctly on device.
+* (UID: 22) Use the stairs to move the player to a different location in the map. Also validate for reverse direction.
+* (UID: 16) Move the player behind the hiding space and let and enemy pass by. Validate detection by enemy when coming out of the hiding space.
+
+**Actual velocity vs. estimated velocity:** 19/24
+
+**Reflection points from retrospective:**
+
+The second level was successfully delivered in this sprint, which we are proud of as it involved a lot of work (6 points). New environment objects were introduced and were integrated into the second level along with the existing environmental objects. We delivered many of the features that had a lower priority, and we believe the client will be happy about this result.
