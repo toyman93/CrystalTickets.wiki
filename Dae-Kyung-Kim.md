@@ -1,19 +1,16 @@
 # Work
 
-* Developed environment - platform placement, door functionality
-* Character movement - refactor
+* Level and environment design- platform placement, sprites
+* Refactoring character movement
 * Parallax scrolling
-* Sprite - background image
+* Game ending mechanism - Sprite, effects
+* Transition between scenes
+* Door & lever functionality & design
+* Refactoring UI to be responsive to all device resolutions
 * Lead in group meetings
 * Organised meetings both with PO and team members
-* Game ending mechanism, scene movement
-* Level designs - platform placement
-* Door & lever functionality & design
-* Refactoring UI
-* Lots of design, adjusting placement of sprites and getting sprites
 
 # Reflections
-
 * Agile is difficult to manage with part-time student/workers
-* Locking down design of sprites speed up development
+* Working with a client from the industry boosts motivation
 * Discussions are crucial in agile, or any software development methodology
