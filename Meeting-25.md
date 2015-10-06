@@ -11,3 +11,4 @@ All group members
 2. Worked on the start menu.
 3. Worked on the menu options that pops up during the game.
 4. Worked on the second level of the game.
+5. Merged all codes into FINAL branch
