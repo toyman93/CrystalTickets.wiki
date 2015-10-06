@@ -2,8 +2,8 @@
 - Pair programmed with Adlin to refactor the movement of the main character.
 - Refactored the shooting function.
 - Defined gravity in this game.
-- Made a joystick for character movement
-- Made a pause menu
+- Made a joystick for character movement, includes move left, right, shoot and jump
+- Made a pause menu with resume, restart, quit options
 - Adjusted jump and shoot
 - Formatted the github wiki.
 - Took all the meeting minutes.
